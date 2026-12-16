@@ -1,4 +1,4 @@
-# Vijetha Kamath — Portfolio
+# Vijetha Kamath Portfolio
 
 A responsive portfolio showcasing my projects, skills, experience, education, and interests.
 
