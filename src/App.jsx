@@ -644,6 +644,53 @@ function App() {
                 <header className="experience-card-header">
                   <div>
                     <p className="experience-label">WORK EXPERIENCE</p>
+                    <h3>Graduate Student Assistant</h3>
+                    <p className="experience-org">
+                      Bob Murphy Access Center (BMAC), CSULB
+                    </p>
+                  </div>
+
+                  <div className="experience-meta">
+                    <strong>Jun 2026 – Sep 2026</strong>
+                    <span>Long Beach, CA</span>
+                  </div>
+                </header>
+
+                <ul className="experience-bullets">
+                  <li>
+                    Maintained and enhanced the BMAC portal, supporting
+                    alternative testing accommodations for 2,800+ registered
+                    students.
+                  </li>
+                  <li>
+                    Built React and TypeScript workflows for applications,
+                    secure document uploads, and appointment scheduling,
+                    reducing manual processing friction by 30%.
+                  </li>
+                  <li>
+                    Integrated REST APIs to support 6,000+ exams, quizzes, and
+                    finals per semester with students’ customized
+                    accommodations.
+                  </li>
+                  <li>
+                    Created 15+ reusable React and Tailwind CSS components and
+                    accessible interfaces for diverse student needs.
+                  </li>
+                  <li>
+                    Validated PostgreSQL records and coordinated data
+                    corrections with support staff, maintaining 96% data
+                    accuracy.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article className="experience-entry">
+              <span className="experience-marker">02</span>
+              <div className="experience-card">
+                <header className="experience-card-header">
+                  <div>
+                    <p className="experience-label">WORK EXPERIENCE</p>
                     <h3>Data Quality Analyst</h3>
                     <p className="experience-org">Glidewell Dental</p>
                   </div>
@@ -670,7 +717,7 @@ function App() {
             </article>
 
             <article className="experience-entry">
-              <span className="experience-marker">02</span>
+              <span className="experience-marker">03</span>
               <div className="experience-card">
                 <header className="experience-card-header">
                   <div>
