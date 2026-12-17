@@ -70,11 +70,12 @@ const projects = [
 
   {
     number: "04",
-    title: "WordPress Event Page",
-    category: "CMS PRACTICE",
+    title: "K's Bakery Website",
+    category: "WORDPRESS WEBSITE",
     description:
-      "A campus events page built while practicing WordPress, Elementor, reusable sections, and responsive layouts.",
-    tech: ["WordPress", "Elementor", "HTML", "CSS"],
+      "Built a bakery website using WordPress’s block editor and a site-export theme, then deployed it on InfinityFree.",
+    tech: ["WordPress", "Gutenberg", "HTML", "CSS", "InfinityFree"],
+    live: "https://ksbakery.infinityfreeapp.com/",
     art: "wordpress",
   },
 
@@ -643,43 +644,25 @@ function App() {
               <div className="experience-card">
                 <header className="experience-card-header">
                   <div>
-                    <p className="experience-label">WORK EXPERIENCE</p>
-                    <h3>Graduate Student Assistant</h3>
-                    <p className="experience-org">
-                      Bob Murphy Access Center (BMAC), CSULB
-                    </p>
+                    <p className="experience-label">FREELEANCE PROJECT</p>
+                    <h3>Freelance Website Developer</h3>
+                    <p className="experience-org">Spark-A-Change Foundation</p>
                   </div>
 
                   <div className="experience-meta">
-                    <strong>Jun 2026 – Sep 2026</strong>
-                    <span>Long Beach, CA</span>
+                    <strong>June 2023 – Oct 2023</strong>
+                    <span>Mumbai, India</span>
                   </div>
                 </header>
 
                 <ul className="experience-bullets">
                   <li>
-                    Maintained and enhanced the BMAC portal, supporting
-                    alternative testing accommodations for 2,800+ registered
-                    students.
+                    Built and customized the Spark-A-Change Foundation website
+                    using WordPress, Elementor, and the Astra theme.
                   </li>
                   <li>
-                    Built React and TypeScript workflows for applications,
-                    secure document uploads, and appointment scheduling,
-                    reducing manual processing friction by 30%.
-                  </li>
-                  <li>
-                    Integrated REST APIs to support 6,000+ exams, quizzes, and
-                    finals per semester with students’ customized
-                    accommodations.
-                  </li>
-                  <li>
-                    Created 15+ reusable React and Tailwind CSS components and
-                    accessible interfaces for diverse student needs.
-                  </li>
-                  <li>
-                    Validated PostgreSQL records and coordinated data
-                    corrections with support staff, maintaining 96% data
-                    accuracy.
+                    Used HTML and CSS to refine page layouts, styling, and
+                    responsive presentation.
                   </li>
                 </ul>
               </div>
@@ -690,27 +673,32 @@ function App() {
               <div className="experience-card">
                 <header className="experience-card-header">
                   <div>
-                    <p className="experience-label">WORK EXPERIENCE</p>
-                    <h3>Data Quality Analyst</h3>
-                    <p className="experience-org">Glidewell Dental</p>
+                    <p className="experience-label">WEB DEVELOPMENT</p>
+                    <h3>Webmaster</h3>
+                    <p className="experience-org">
+                      IEEE Student Branch, Rajiv Gandhi Institute of Technology
+                      (RGIT)
+                    </p>
                   </div>
+
                   <div className="experience-meta">
-                    <strong>Oct 2023 – Jul 2025</strong>
+                    <strong>Aug 2021 – Nov 2022</strong>
                     <span>Mumbai, India</span>
                   </div>
                 </header>
+
                 <ul className="experience-bullets">
                   <li>
-                    Designed Python, SQL, and AWS workflows to structure JSON
-                    data, with validation and quality checks.
+                    Contributed to building the IEEE RGIT website using
+                    WordPress during my second year.
                   </li>
                   <li>
-                    Used Tamr for entity resolution across 7 sources, reducing
-                    10,000+ records to about 2,000 unique entities.
+                    Updated and maintained the website through my third and
+                    fourth years, keeping its pages and information current.
                   </li>
                   <li>
-                    Created SQL queries, Redshift views, and Tableau KPI reports
-                    to analyze trends and share findings.
+                    Worked with WordPress, PHP, MySQL, HTML, CSS, and JavaScript
+                    as part of the website’s development and maintenance.
                   </li>
                 </ul>
               </div>
@@ -742,6 +730,37 @@ function App() {
                   <li>
                     Deployed web applications and refined visual designs for
                     their intended audiences.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article className="experience-entry">
+              <span className="experience-marker">02</span>
+              <div className="experience-card">
+                <header className="experience-card-header">
+                  <div>
+                    <p className="experience-label">WORK EXPERIENCE</p>
+                    <h3>Data Quality Analyst</h3>
+                    <p className="experience-org">Glidewell Dental</p>
+                  </div>
+                  <div className="experience-meta">
+                    <strong>Oct 2023 – Jul 2025</strong>
+                    <span>Mumbai, India</span>
+                  </div>
+                </header>
+                <ul className="experience-bullets">
+                  <li>
+                    Designed Python, SQL, and AWS workflows to structure JSON
+                    data, with validation and quality checks.
+                  </li>
+                  <li>
+                    Used Tamr for entity resolution across 7 sources, reducing
+                    10,000+ records to about 2,000 unique entities.
+                  </li>
+                  <li>
+                    Created SQL queries, Redshift views, and Tableau KPI reports
+                    to analyze trends and share findings.
                   </li>
                 </ul>
               </div>
